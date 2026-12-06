@@ -1,0 +1,15 @@
+agent7 - Win7 x86 build (mbedTLS TLS stack)
+=========================================
+build time : 2026-12-06 22:44
+size       : 811008 bytes
+sha256     : 04e6fd288b92324013adeeffa599ecd2007da0482a9ae17dd2800901d45058ad
+TLS        : mbedTLS 2.28.9 (statically linked) + embedded Mozilla CA bundle
+
+DLL dependencies (all shipped with Windows 7):
+  KERNEL32 USER32 GDI32 ADVAPI32 CRYPT32 WS2_32 msvcrt
+
+How to use:
+  1. Copy agent7.exe to C:/Users/Public/
+  2. Run agent7.exe (no install, no runtime needed)
+  3. Fill in API URL / Key / Model, then click Save + Test
+  4. Double-click agent7.exe again to stop a running screen action

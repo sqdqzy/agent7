@@ -1,0 +1,22 @@
+# 默认按文本处理，但不做行尾转换（保持仓库内 LF 统一）
+* text=auto eol=lf
+
+# 二进制文件不做任何转换
+*.exe binary
+*.a    binary
+*.o    binary
+*.res  binary
+*.dll  binary
+*.png  binary
+*.jpg  binary
+*.iso  binary
+*.msu  binary
+
+# Windows 批处理脚本在仓库内保持 CRLF，方便直接双击运行
+*.bat  text eol=crlf
+*.ps1  text eol=crlf
+
+# Python 与 C 源文件保持 LF
+*.py   text eol=lf
+*.c    text eol=lf
+*.h    text eol=lf
