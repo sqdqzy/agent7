@@ -10,7 +10,19 @@
 agent7.exe   811,008 bytes
 DLL 依赖     KERNEL32 / USER32 / GDI32 / ADVAPI32 / CRYPT32 / WS2_32 / msvcrt
              （全部为 Win7 系统自带）
+SHA256       3b1b9aff6ba6566aa193339680fdce5e569686219498f5c4706f9889190b858b
 ```
+
+### 下载
+
+| 渠道 | 地址 |
+|---|---|
+| 下载页（推荐） | https://sqdqzy.github.io/tools/agent7/ |
+| 直链 | https://sqdqzy.github.io/tools/agent7/agent7.exe |
+| GitHub Release | https://github.com/sqdqzy/agent7/releases/tag/v1.0.0 |
+
+> 下载页走 GitHub Pages CDN，实测 2 秒左右可达；Release 直链要经重定向，
+> 慢的时候要 30 秒。在国内网络或 Win7 虚拟机里建议优先用下载页。
 
 ---
 
