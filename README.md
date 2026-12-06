@@ -17,12 +17,16 @@ SHA256       3b1b9aff6ba6566aa193339680fdce5e569686219498f5c4706f9889190b858b
 
 | 渠道 | 地址 |
 |---|---|
-| 下载页（推荐） | https://sqdqzy.github.io/tools/agent7/ |
-| 直链 | https://sqdqzy.github.io/tools/agent7/agent7.exe |
+| Gitee 直链（国内最快） | https://gitee.com/sqdqzy/agent7/releases/download/v1.0.0/agent7.exe |
+| 下载页（GitHub Pages） | https://sqdqzy.github.io/tools/agent7/ |
+| Pages 直链 | https://sqdqzy.github.io/tools/agent7/agent7.exe |
 | GitHub Release | https://github.com/sqdqzy/agent7/releases/tag/v1.0.0 |
 
-> 下载页走 GitHub Pages CDN，实测 2 秒左右可达；Release 直链要经重定向，
-> 慢的时候要 30 秒。在国内网络或 Win7 虚拟机里建议优先用下载页。
+> Gitee 与 GitHub Pages 都走国内 CDN，实测下载 811 KB 的 exe 约 **2 秒**；
+> GitHub Release 直链要经重定向，慢的时候要 30 秒。国内网络或 Win7 虚拟机里
+> 优先用 Gitee 直链。
+
+源码仓库：GitHub https://github.com/sqdqzy/agent7 ｜ Gitee https://gitee.com/sqdqzy/agent7
 
 ---
 
